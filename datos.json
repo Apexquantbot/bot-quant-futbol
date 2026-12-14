@@ -1,7 +1,7 @@
 {
   "version_bot": "5.6",
-  "ultima_actualizacion": "20:01",
-  "ultima_actualizacion_utc": "2026-12-14T19:01:01Z",
+  "ultima_actualizacion": "20:15",
+  "ultima_actualizacion_utc": "2026-12-14T19:15:36Z",
   "huso_horario": "Europe/Madrid",
   "semana_activa": "2026-W51",
   "lunes_semana": "2026-12-14",
@@ -32,9 +32,9 @@
       "hora_utc": "2026-12-14T17:30:00Z",
       "utcDate": "2026-12-14T17:30:00Z",
       "timestamp_ms": 1797269400000,
-      "minutos_restantes": -91,
+      "minutos_restantes": -106,
       "estado": "IN_PLAY",
-      "minuto_juego": "76'",
+      "minuto_juego": "90'",
       "marcador": "2 - 0",
       "goles_local": 2,
       "goles_visitante": 0,
@@ -95,7 +95,7 @@
       "hora_utc": "2026-12-14T19:45:00Z",
       "utcDate": "2026-12-14T19:45:00Z",
       "timestamp_ms": 1797277500000,
-      "minutos_restantes": 44,
+      "minutos_restantes": 29,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -145,179 +145,6 @@
       }
     },
     {
-      "id": 564778,
-      "local": "RCD Espanyol de Barcelona",
-      "visitante": "RC Celta de Vigo",
-      "escudo_local": "https://crests.football-data.org/80.png",
-      "escudo_visitante": "https://crests.football-data.org/558.png",
-      "liga": "LaLiga EA Sports",
-      "liga_key": "laliga",
-      "fecha": "2026-12-14",
-      "hora": "21:00",
-      "fecha_hora_display": "14/12 • 21:00",
-      "hora_utc": "2026-12-14T20:00:00Z",
-      "utcDate": "2026-12-14T20:00:00Z",
-      "timestamp_ms": 1797278400000,
-      "minutos_restantes": 59,
-      "estado": "TIMED",
-      "minuto_juego": null,
-      "marcador": null,
-      "goles_local": null,
-      "goles_visitante": null,
-      "mercado": "Menos de 2.5 Goles (Under 2.5)",
-      "tipo_mercado": "GOLES",
-      "categoria_visual": "goles",
-      "equipo_pronosticado": null,
-      "cuota": 1.81,
-      "prob_modelo": "60.1%",
-      "ev": "+8.7%",
-      "ev_numero": 8.7,
-      "stake": 1,
-      "n_casas": 14,
-      "casa": "Betsson",
-      "sel": {
-        "t": "TOT",
-        "s": "U",
-        "l": 2.5,
-        "sc": "FT"
-      },
-      "cuota_ref": null,
-      "cuota_minima": null,
-      "sin_modelo_ok": false,
-      "ht_local": null,
-      "ht_visitante": null,
-      "push": false,
-      "prob_mercado": 53.8,
-      "prob_estadistica": 71.6,
-      "confirmado_stats": true,
-      "xg_local": 1.08,
-      "xg_visitante": 0.78,
-      "tiene_pronostico": true,
-      "analizado": true,
-      "nota_cuotas": null,
-      "fav": {
-        "por_casa": {
-          "William Hill": [
-            {
-              "mercado": "Menos de 2.5 Goles (Under 2.5)",
-              "tipo": "GOLES",
-              "sel": {
-                "t": "TOT",
-                "s": "U",
-                "l": 2.5,
-                "sc": "FT"
-              },
-              "equipo": null,
-              "cuota": 1.8,
-              "prob": 0.6008,
-              "ev": 8.2,
-              "confirmado": true
-            }
-          ],
-          "Betsson": [
-            {
-              "mercado": "Menos de 2.5 Goles (Under 2.5)",
-              "tipo": "GOLES",
-              "sel": {
-                "t": "TOT",
-                "s": "U",
-                "l": 2.5,
-                "sc": "FT"
-              },
-              "equipo": null,
-              "cuota": 1.81,
-              "prob": 0.6005,
-              "ev": 8.7,
-              "confirmado": true
-            }
-          ],
-          "Marathon Bet": [
-            {
-              "mercado": "Menos de 2.5 Goles (Under 2.5)",
-              "tipo": "GOLES",
-              "sel": {
-                "t": "TOT",
-                "s": "U",
-                "l": 2.5,
-                "sc": "FT"
-              },
-              "equipo": null,
-              "cuota": 1.75,
-              "prob": 0.5999,
-              "ev": 5.0,
-              "confirmado": true
-            }
-          ],
-          "Coolbet": [
-            {
-              "mercado": "Menos de 2.5 Goles (Under 2.5)",
-              "tipo": "GOLES",
-              "sel": {
-                "t": "TOT",
-                "s": "U",
-                "l": 2.5,
-                "sc": "FT"
-              },
-              "equipo": null,
-              "cuota": 1.78,
-              "prob": 0.5999,
-              "ev": 6.8,
-              "confirmado": true
-            }
-          ],
-          "Tipico": [
-            {
-              "mercado": "Menos de 2.5 Goles (Under 2.5)",
-              "tipo": "GOLES",
-              "sel": {
-                "t": "TOT",
-                "s": "U",
-                "l": 2.5,
-                "sc": "FT"
-              },
-              "equipo": null,
-              "cuota": 1.8,
-              "prob": 0.6008,
-              "ev": 8.1,
-              "confirmado": true
-            }
-          ],
-          "Nordic Bet": [
-            {
-              "mercado": "Menos de 2.5 Goles (Under 2.5)",
-              "tipo": "GOLES",
-              "sel": {
-                "t": "TOT",
-                "s": "U",
-                "l": 2.5,
-                "sc": "FT"
-              },
-              "equipo": null,
-              "cuota": 1.78,
-              "prob": 0.6005,
-              "ev": 6.9,
-              "confirmado": true
-            }
-          ]
-        }
-      },
-      "semana_id": "2026-W51",
-      "telegram_enviado": true,
-      "es_empate_ht": false,
-      "acertado": null,
-      "form_info": {
-        "ajuste_prob": 0.0,
-        "racha_local": "W-D-W-D-D",
-        "racha_visitante": "L-D-L-L-L",
-        "tendencia": "🔥 Racha Favorable Local (+Dinámica)",
-        "resumen": "Local: W-D-W-D-D (9 pts) vs Vis: L-D-L-L-L (1 pts)",
-        "diferencia_forma": 8,
-        "es_club_top_local": false,
-        "es_club_top_vis": false,
-        "real": true
-      }
-    },
-    {
       "id": 560684,
       "local": "Hull City AFC",
       "visitante": "Tottenham Hotspur FC",
@@ -331,7 +158,7 @@
       "hora_utc": "2026-12-14T20:00:00Z",
       "utcDate": "2026-12-14T20:00:00Z",
       "timestamp_ms": 1797278400000,
-      "minutos_restantes": 59,
+      "minutos_restantes": 44,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -533,6 +360,179 @@
       }
     },
     {
+      "id": 564778,
+      "local": "RCD Espanyol de Barcelona",
+      "visitante": "RC Celta de Vigo",
+      "escudo_local": "https://crests.football-data.org/80.png",
+      "escudo_visitante": "https://crests.football-data.org/558.png",
+      "liga": "LaLiga EA Sports",
+      "liga_key": "laliga",
+      "fecha": "2026-12-14",
+      "hora": "21:00",
+      "fecha_hora_display": "14/12 • 21:00",
+      "hora_utc": "2026-12-14T20:00:00Z",
+      "utcDate": "2026-12-14T20:00:00Z",
+      "timestamp_ms": 1797278400000,
+      "minutos_restantes": 44,
+      "estado": "TIMED",
+      "minuto_juego": null,
+      "marcador": null,
+      "goles_local": null,
+      "goles_visitante": null,
+      "mercado": "Menos de 2.5 Goles (Under 2.5)",
+      "tipo_mercado": "GOLES",
+      "categoria_visual": "goles",
+      "equipo_pronosticado": null,
+      "cuota": 1.81,
+      "prob_modelo": "60.1%",
+      "ev": "+8.7%",
+      "ev_numero": 8.7,
+      "stake": 1,
+      "n_casas": 14,
+      "casa": "Betsson",
+      "sel": {
+        "t": "TOT",
+        "s": "U",
+        "l": 2.5,
+        "sc": "FT"
+      },
+      "cuota_ref": null,
+      "cuota_minima": null,
+      "sin_modelo_ok": false,
+      "ht_local": null,
+      "ht_visitante": null,
+      "push": false,
+      "prob_mercado": 53.8,
+      "prob_estadistica": 71.6,
+      "confirmado_stats": true,
+      "xg_local": 1.08,
+      "xg_visitante": 0.78,
+      "tiene_pronostico": true,
+      "analizado": true,
+      "nota_cuotas": null,
+      "fav": {
+        "por_casa": {
+          "William Hill": [
+            {
+              "mercado": "Menos de 2.5 Goles (Under 2.5)",
+              "tipo": "GOLES",
+              "sel": {
+                "t": "TOT",
+                "s": "U",
+                "l": 2.5,
+                "sc": "FT"
+              },
+              "equipo": null,
+              "cuota": 1.8,
+              "prob": 0.6008,
+              "ev": 8.2,
+              "confirmado": true
+            }
+          ],
+          "Betsson": [
+            {
+              "mercado": "Menos de 2.5 Goles (Under 2.5)",
+              "tipo": "GOLES",
+              "sel": {
+                "t": "TOT",
+                "s": "U",
+                "l": 2.5,
+                "sc": "FT"
+              },
+              "equipo": null,
+              "cuota": 1.81,
+              "prob": 0.6005,
+              "ev": 8.7,
+              "confirmado": true
+            }
+          ],
+          "Marathon Bet": [
+            {
+              "mercado": "Menos de 2.5 Goles (Under 2.5)",
+              "tipo": "GOLES",
+              "sel": {
+                "t": "TOT",
+                "s": "U",
+                "l": 2.5,
+                "sc": "FT"
+              },
+              "equipo": null,
+              "cuota": 1.75,
+              "prob": 0.5999,
+              "ev": 5.0,
+              "confirmado": true
+            }
+          ],
+          "Coolbet": [
+            {
+              "mercado": "Menos de 2.5 Goles (Under 2.5)",
+              "tipo": "GOLES",
+              "sel": {
+                "t": "TOT",
+                "s": "U",
+                "l": 2.5,
+                "sc": "FT"
+              },
+              "equipo": null,
+              "cuota": 1.78,
+              "prob": 0.5999,
+              "ev": 6.8,
+              "confirmado": true
+            }
+          ],
+          "Tipico": [
+            {
+              "mercado": "Menos de 2.5 Goles (Under 2.5)",
+              "tipo": "GOLES",
+              "sel": {
+                "t": "TOT",
+                "s": "U",
+                "l": 2.5,
+                "sc": "FT"
+              },
+              "equipo": null,
+              "cuota": 1.8,
+              "prob": 0.6008,
+              "ev": 8.1,
+              "confirmado": true
+            }
+          ],
+          "Nordic Bet": [
+            {
+              "mercado": "Menos de 2.5 Goles (Under 2.5)",
+              "tipo": "GOLES",
+              "sel": {
+                "t": "TOT",
+                "s": "U",
+                "l": 2.5,
+                "sc": "FT"
+              },
+              "equipo": null,
+              "cuota": 1.78,
+              "prob": 0.6005,
+              "ev": 6.9,
+              "confirmado": true
+            }
+          ]
+        }
+      },
+      "semana_id": "2026-W51",
+      "telegram_enviado": true,
+      "es_empate_ht": false,
+      "acertado": null,
+      "form_info": {
+        "ajuste_prob": 0.0,
+        "racha_local": "W-D-W-D-D",
+        "racha_visitante": "L-D-L-L-L",
+        "tendencia": "🔥 Racha Favorable Local (+Dinámica)",
+        "resumen": "Local: W-D-W-D-D (9 pts) vs Vis: L-D-L-L-L (1 pts)",
+        "diferencia_forma": 8,
+        "es_club_top_local": false,
+        "es_club_top_vis": false,
+        "real": true
+      }
+    },
+    {
       "id": 558482,
       "local": "Frosinone Calcio",
       "visitante": "SS Lazio",
@@ -546,7 +546,7 @@
       "hora_utc": "2026-12-18T17:30:00Z",
       "utcDate": "2026-12-18T17:30:00Z",
       "timestamp_ms": 1797615000000,
-      "minutos_restantes": 5669,
+      "minutos_restantes": 5654,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -609,7 +609,7 @@
       "hora_utc": "2026-12-18T19:30:00Z",
       "utcDate": "2026-12-18T19:30:00Z",
       "timestamp_ms": 1797622200000,
-      "minutos_restantes": 5789,
+      "minutos_restantes": 5774,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -672,7 +672,7 @@
       "hora_utc": "2026-12-18T19:45:00Z",
       "utcDate": "2026-12-18T19:45:00Z",
       "timestamp_ms": 1797623100000,
-      "minutos_restantes": 5804,
+      "minutos_restantes": 5789,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
