@@ -1,7 +1,7 @@
 {
   "version_bot": "5.6",
-  "ultima_actualizacion": "08:15",
-  "ultima_actualizacion_utc": "2026-12-21T07:15:35Z",
+  "ultima_actualizacion": "08:30",
+  "ultima_actualizacion_utc": "2026-12-21T07:30:47Z",
   "huso_horario": "Europe/Madrid",
   "semana_activa": "2026-W52",
   "lunes_semana": "2026-12-21",
@@ -32,7 +32,7 @@
       "hora_utc": "2026-12-21T20:00:00Z",
       "utcDate": "2026-12-21T20:00:00Z",
       "timestamp_ms": 1797883200000,
-      "minutos_restantes": 764,
+      "minutos_restantes": 749,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -95,7 +95,7 @@
       "hora_utc": "2026-12-21T20:00:00Z",
       "utcDate": "2026-12-21T20:00:00Z",
       "timestamp_ms": 1797883200000,
-      "minutos_restantes": 764,
+      "minutos_restantes": 749,
       "estado": "TIMED",
       "minuto_juego": null,
       "marcador": null,
@@ -152,7 +152,7 @@
     "restante_inicio": 215.0
   },
   "formas_equipos": {
-    "t": "2026-12-21T05:45:53Z",
+    "t": "2026-12-21T07:30:47Z",
     "e": {
       "57": "D-D-L-W-W",
       "1076": "L-W-L-L-D",
