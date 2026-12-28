@@ -1,7 +1,7 @@
 {
   "version_bot": "5.6",
-  "ultima_actualizacion": "10:15",
-  "ultima_actualizacion_utc": "2026-12-28T09:15:44Z",
+  "ultima_actualizacion": "10:30",
+  "ultima_actualizacion_utc": "2026-12-28T09:30:50Z",
   "huso_horario": "Europe/Madrid",
   "semana_activa": "2026-W53",
   "lunes_semana": "2026-12-28",
@@ -837,7 +837,7 @@
   "diagnostico": {
     "perfil_mercados": null,
     "presupuesto_dia": 38.8,
-    "partidos_api": 41,
+    "partidos_api": 0,
     "atascados": 0,
     "ausentes": 0,
     "alertas_pendientes": 0,
