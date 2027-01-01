@@ -10,7 +10,7 @@ import difflib
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 
-VERSION = "5.6"
+VERSION = "5.7"
 
 # ==============================================================================
 # CONFIGURACIÓN DE APIS Y TELEGRAM (CANAL OFICIAL)
@@ -69,7 +69,7 @@ MIN_CASAS_CONSENSO = int(os.getenv("ODDS_MIN_CASAS", "4"))
 CREDITOS_RESERVA = float(os.getenv("ODDS_MIN_CREDITS", "20"))
 MAX_CONSULTAS_CICLO = int(os.getenv("ODDS_MAX_CALLS", "10"))
 EV_MINIMO_PCT = float(os.getenv("EV_MINIMO_PCT", "3.0"))     # filtro de alerta (+EV >= 3% por defecto)
-CUOTA_MAXIMA = float(os.getenv("ODDS_MAX_CUOTA", "3.0"))   # sin alertas a cuotas "locas" (resultados muy improbables)
+CUOTA_MAXIMA = float(os.getenv("ODDS_MAX_CUOTA", "2.5"))   # ene-2027: 2,5-3,0 perdía un 16 %;   # sin alertas a cuotas "locas" (resultados muy improbables)
 PROB_MINIMA = float(os.getenv("ODDS_MIN_PROB", "0.40"))    # probabilidad mínima para alertar (nada de apuestas "a la lotería")
 
 # Combinadas de favoritos (máximo 3 partidos, todas las selecciones en la misma casa)
@@ -80,7 +80,7 @@ COMBI_PROB_PATA_MIN = float(os.getenv("COMBI_PROB_PATA_MIN", "0.50"))  # y ser c
 COMBI_CUOTA_PATA = (1.25, 2.30)
 COMBI_PROB_MIN = float(os.getenv("COMBI_PROB_MIN", "0.30"))            # probabilidad conjunta mínima
 COMBI_EV_MIN = float(os.getenv("COMBI_EV_MIN", "6.0"))                 # ventaja conjunta mínima (%)
-EV_MAXIMO_PCT = 20.0    # por encima se considera dato sospechoso (cuota errónea / línea distinta)
+EV_MAXIMO_PCT = 12.0    # ene-2027: con EV >= 12 % se perdía; por encima se considera dato sospechoso (cuota errónea / línea distinta)
 VENTANA_MIN = 15
 VENTANA_MAX = 90
 
@@ -164,7 +164,8 @@ PERFILES_MERCADOS = {
 }
 ODDS_PERFIL = os.getenv("ODDS_PERFIL", "reducido")      # reducido | auto | basico | medio | completo
 # Familias de mercado que se analizan (el resto se ignora aunque la casa los ofrezca)
-MERCADOS_ACTIVOS = {m.strip().upper() for m in os.getenv("MERCADOS_ACTIVOS", "1X2,DC,TOT,BTTS").split(",") if m.strip()}
+# ene-2027: solo goles (1X2 y doble oportunidad perdían dinero)
+MERCADOS_ACTIVOS = {m.strip().upper() for m in os.getenv("MERCADOS_ACTIVOS", "TOT").split(",") if m.strip()}
 ESCALAS_ACTIVAS = {m.strip().upper() for m in os.getenv("ESCALAS_ACTIVAS", "FT").split(",") if m.strip()}
 ODDS_MARKETS_FORZADOS = os.getenv("ODDS_MARKETS", "")   # si se define, sustituye al perfil
 
@@ -567,6 +568,7 @@ def evaluar_pick(sel, mercado, tipo, gl, gv, hl=None, hv=None, nombre_local="", 
 # GENERACIÓN DE CANDIDATOS (todos los mercados disponibles)
 # ==============================================================================
 LINEAS_TOTALES = (1.5, 2.5, 3.5)
+OVER_25_ACTIVO = os.getenv("OVER_25_ACTIVO", "0") == "1"
 LINEAS_EQUIPO = (0.5, 1.5, 2.5)
 LINEAS_HANDICAP = (1.5, 2.0, 2.5)
 ESPERADOS_GRUPO = {"1X2": 3, "TOT": 2, "TT": 2, "BTTS": 2, "HC": 2, "COR": 2, "CARD": 2}
@@ -593,6 +595,8 @@ def _spec_desde_grupo(gk, sel):
     if tg == "1X2":
         return {"t": "1X2", "s": sel, "sc": sc}
     if tg == "TOT":
+        if gk[2] == 2.5 and sel == "O" and not OVER_25_ACTIVO:
+            return None   # ene-2027: «Más de 2,5 goles» perdía un 20 %
         return {"t": "TOT", "s": sel, "l": gk[2], "sc": sc} if gk[2] in LINEAS_TOTALES else None
     if tg == "TT":
         return {"t": "TT", "team": gk[2], "s": sel, "l": gk[3], "sc": "FT"} if gk[3] in LINEAS_EQUIPO else None
